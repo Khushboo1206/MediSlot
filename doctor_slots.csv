@@ -1,0 +1,13 @@
+doctor_id,doctor_name,department,date,time,status,patient_name
+D001,Dr. Sharma,Cardiology,2026-11-24,10:00 AM,Booked,Rahul
+D001,Dr. Sharma,Cardiology,2026-11-24,11:00 AM,Available,
+D001,Dr. Sharma,Cardiology,2026-11-24,12:00 PM,Available,
+D002,Dr. Mehta,Dermatology,2026-11-24,10:00 AM,Available,
+D002,Dr. Mehta,Dermatology,2026-11-24,11:00 AM,Available,
+D002,Dr. Mehta,Dermatology,2026-11-24,12:00 PM,Available,
+D003,Dr. Patel,Orthopedics,2026-11-24,10:00 AM,Available,
+D003,Dr. Patel,Orthopedics,2026-11-24,11:00 AM,Available,
+D003,Dr. Patel,Orthopedics,2026-11-24,12:00 PM,Available,
+D004,Dr. Verma,Neurology,2026-11-24,10:00 AM,Available,
+D004,Dr. Verma,Neurology,2026-11-24,11:00 AM,Available,
+D004,Dr. Verma,Neurology,2026-11-24,12:00 PM,Available,
